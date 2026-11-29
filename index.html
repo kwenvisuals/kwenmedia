@@ -688,6 +688,39 @@
     }
     /* opsz-global: Inter 18pt optical size everywhere */
     html { font-optical-sizing: none; font-variation-settings: 'opsz' 18; }
+    /* ── HOME OFFER / PLANS TEASER ── */
+    .hp-offer {
+      max-width: 1100px; margin: 56px auto 0; display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+      border: 1px solid rgba(255,255,255,.14); border-radius: 6px; overflow: hidden; background: var(--dark2);
+    }
+    .hp-offer-l {
+      background: #f5f5f0; color: #0a0a0a; padding: 40px 36px; display: flex; flex-direction: column; justify-content: center;
+    }
+    .hp-tag { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; }
+    .hp-price { font-family: 'Inter', sans-serif; font-weight: 900; font-size: 120px; line-height: .9; letter-spacing: -0.06em; margin: 14px 0 12px; }
+    .hp-cur { font-size: .42em; vertical-align: top; position: relative; top: .25em; margin-right: 4px; letter-spacing: 0; }
+    .hp-sub { font-size: 14px; line-height: 1.6; color: rgba(10,10,10,.7); }
+    .hp-offer-r { padding: 40px 44px; display: flex; flex-direction: column; justify-content: center; }
+    .hp-offer-r h3 { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 28px; letter-spacing: -0.02em; text-transform: uppercase; }
+    .hp-offer-r p { color: rgba(245,245,240,.75); font-size: 15px; line-height: 1.7; margin-top: 10px; }
+    .hp-offer-r b { color: var(--white); }
+    .hp-btns { display: flex; gap: 12px; margin-top: 26px; flex-wrap: wrap; }
+    .hp-btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 16px 24px; border-radius: 2px; text-decoration: none;
+      font: 600 11px 'DM Sans', sans-serif; letter-spacing: 3px; text-transform: uppercase; transition: all .2s;
+    }
+    .hp-btn-solid { background: var(--white); color: var(--black); border: 1px solid var(--white); }
+    .hp-btn-solid:hover { transform: translateY(-1px); background: #fff; }
+    .hp-btn-line { color: var(--white); border: 1px solid rgba(255,255,255,.3); }
+    .hp-btn-line:hover { border-color: var(--white); }
+    @media (max-width: 820px) {
+      .hp-offer { grid-template-columns: 1fr; margin: 40px 0 0; }
+      .hp-btn { letter-spacing: 2px; }
+      .hp-offer-l, .hp-offer-r { padding: 32px 26px; }
+      .hp-price { font-size: 96px; }
+      .hp-offer-r h3 { font-size: 22px; }
+      .hp-btn { width: 100%; justify-content: center; }
+    }
     </style>
   <link rel="stylesheet" href="contact.css" />
   <link rel="icon" href="favicon.ico" sizes="any" />
@@ -772,8 +805,8 @@
           <div class="pkg-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg></div>
           <div class="pkg-info">
             <div class="pkg-name">BRANDING EDIT</div>
-            <div class="pkg-old">$120</div>
-            <div class="pkg-price">$50</div>
+            <div class="pkg-old">$130</div>
+            <div class="pkg-price">$60</div>
             <ul class="pkg-features"><li>15–59 SEC</li><li>TALKING HEAD + B-ROLL</li><li>MOTION GRAPHICS + CAPTIONS</li></ul>
             <div class="pkg-meta"><span>24–72H DELIVERY</span><span>2 REVISIONS</span></div>
           </div>
@@ -791,8 +824,8 @@
           <div class="pkg-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg></div>
           <div class="pkg-info">
             <div class="pkg-name">GROOVY EDIT</div>
-            <div class="pkg-old">$140</div>
-            <div class="pkg-price">$70</div>
+            <div class="pkg-old">$150</div>
+            <div class="pkg-price">$80</div>
             <ul class="pkg-features"><li>15–59 SEC</li><li>STANDOUT SOCIAL POSTS</li><li>FAST-PACED, CLEAN</li></ul>
             <div class="pkg-meta"><span>24–72H DELIVERY</span><span>2 REVISIONS</span></div>
           </div>
@@ -841,6 +874,23 @@
           <button type="button" class="pkg-mute" aria-label="Unmute"><svg class="ic-muted" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg><svg class="ic-sound" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>
         </div>
         <div class="pkg-foot"><button type="button" class="pkg-select" data-pkg="value">Select</button></div>
+      </div>
+    </div>
+
+    <!-- PLANS TEASER -->
+    <div class="hp-offer fade-in">
+      <div class="hp-offer-l">
+        <p class="hp-tag">New client offer</p>
+        <div class="hp-price"><span class="hp-cur">$</span>30</div>
+        <p class="hp-sub">Your first edit. Any short-form style, full quality.</p>
+      </div>
+      <div class="hp-offer-r">
+        <h3>Need more than one video?</h3>
+        <p>Monthly plans from <b>$60</b> per video, plus listing packs for every property.</p>
+        <div class="hp-btns">
+          <a href="order.html?trial=1" class="hp-btn hp-btn-solid">Claim my $30 edit <span>&rarr;</span></a>
+          <a href="order.html#plans" class="hp-btn hp-btn-line">See all packages</a>
+        </div>
       </div>
     </div>
 
@@ -1179,8 +1229,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // Order request modal
   const PKGS = {
     premium:   { name: 'Viral Edit',     price: 80,  format: '9:16 · Vertical',  includes: ['15–59 sec', 'Fast, trend-driven', 'Creative, rhythmic'] },
-    branding:  { name: 'Branding Edit',  price: 50,  format: '9:16 · Vertical',  includes: ['15–59 sec', 'Talking head + B-roll', 'Motion graphics + captions'] },
-    tour:      { name: 'Groovy Edit',    price: 70,  format: '9:16 · Vertical',  includes: ['15–59 sec', 'Standout social posts', 'Fast-paced, clean'] },
+    branding:  { name: 'Branding Edit',  price: 60,  format: '9:16 · Vertical',  includes: ['15–59 sec', 'Talking head + B-roll', 'Motion graphics + captions'] },
+    tour:      { name: 'Groovy Edit',    price: 80,  format: '9:16 · Vertical',  includes: ['15–59 sec', 'Standout social posts', 'Fast-paced, clean'] },
     cinematic: { name: 'Cinematic Edit', price: 120, format: '16:9 · Horizontal', includes: ['20 sec – 2 min', 'Elegant, cinematic'] },
     value:     { name: 'Value Edit',     price: 100, format: '16:9 · Horizontal', includes: ['20 sec – 2 min', 'Walkthrough', 'Clean, ambient'] }
   };
