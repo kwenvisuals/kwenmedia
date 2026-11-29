@@ -849,6 +849,7 @@
     }
     .pl-trial h3 { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.02em; }
     .pl-trial p { color: var(--gray); font-size: 14px; margin-top: 6px; }
+    .pl-trial-top { max-width: 1100px; margin: 0 auto 56px; }
     .pl-trial-btn { width: auto; flex: none; background: var(--white); color: var(--black); border-color: var(--white); }
     @media (max-width: 960px) { .pl-3 { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; } }
     @media (max-width: 768px) {
@@ -887,6 +888,15 @@
     <p class="section-label">Pricing</p>
     <h1 class="section-title">Order Edits</h1>
     <p style="color:var(--gray);font-size:14px;max-width:500px;margin:0 auto;">Pick your edit style below, hit Select, and send us your order on Instagram or WhatsApp.</p>
+  </div>
+
+  <div class="pl-trial pl-trial-top fade-in">
+    <div>
+      <p class="pl-label" style="margin:0 0 8px;">New here?</p>
+      <h3>Try your first edit for <b>$30</b>.</h3>
+      <p>Any short-form style, full quality, one time per client. See the work before you commit.</p>
+    </div>
+    <button type="button" class="pl-select pl-trial-btn" data-pkg="trial">Claim first edit</button>
   </div>
 
   <div class="alacarte" id="packages">
@@ -1014,8 +1024,8 @@
         
         <h3 class="pl-name">Starter</h3>
         <p class="pl-for">For agents posting every week</p>
-        <div class="pl-price"><b>$260</b><span>/ month</span></div>
-        <p class="pl-unit">4 short videos a month · <em>$65 per video</em></p>
+        <div class="pl-price"><b>$280</b><span>/ month</span></div>
+        <p class="pl-unit">4 short videos a month · <em>$70 per video</em></p>
         <ul class="pl-feats"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>4 short-form videos (Viral, Branding or Groovy)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>72-hour delivery</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>2 revision rounds per video</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Unused videos roll over 1 month</span></li></ul>
         <button type="button" class="pl-select" data-pkg="starter">Choose Starter</button>
       </div>
@@ -1023,8 +1033,8 @@
         <div class="pl-badge">MOST POPULAR</div>
         <h3 class="pl-name">Growth</h3>
         <p class="pl-for">For agents and teams growing fast</p>
-        <div class="pl-price"><b>$480</b><span>/ month</span></div>
-        <p class="pl-unit">8 short videos a month · <em>$60 per video</em></p>
+        <div class="pl-price"><b>$520</b><span>/ month</span></div>
+        <p class="pl-unit">8 short videos a month · <em>$65 per video</em></p>
         <ul class="pl-feats"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>8 short-form videos (any style)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>48-hour delivery</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>2 revision rounds per video</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Your own saved style: fonts, colors, captions</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Unused videos roll over 1 month</span></li></ul>
         <button type="button" class="pl-select" data-pkg="growth">Choose Growth</button>
       </div>
@@ -1032,8 +1042,8 @@
         
         <h3 class="pl-name">Scale</h3>
         <p class="pl-for">For media companies with volume</p>
-        <div class="pl-price"><b>$880</b><span>/ month</span></div>
-        <p class="pl-unit">16 short videos a month · <em>$55 per video</em></p>
+        <div class="pl-price"><b>$960</b><span>/ month</span></div>
+        <p class="pl-unit">16 short videos a month · <em>$60 per video</em></p>
         <ul class="pl-feats"><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>16 short-form videos (any style)</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>24-hour delivery</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>3 revision rounds per video</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Dedicated editor who knows your brand</span></li><li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Unused videos roll over 1 month</span></li></ul>
         <button type="button" class="pl-select" data-pkg="scale">Choose Scale</button>
       </div>
@@ -1059,14 +1069,6 @@
       </div>
   </div>
 
-  <div class="pl-trial fade-in">
-    <div>
-      <p class="pl-label" style="margin:0 0 8px;">New here?</p>
-      <h3>Try your first edit for <b>$30</b>.</h3>
-      <p>Any short-form style, full quality, one time per client. See the work before you commit.</p>
-    </div>
-    <button type="button" class="pl-select pl-trial-btn" data-pkg="trial">Claim first edit</button>
-  </div>
 </section>
 
 <!-- THE WORK -->
@@ -1269,9 +1271,9 @@ document.addEventListener('DOMContentLoaded', () => {
     tour:      { name: 'Groovy Edit',    price: 70,  format: '9:16 · Vertical',  includes: ['15–59 sec', 'Standout social posts', 'Fast-paced, clean'] },
     cinematic: { name: 'Cinematic Edit', price: 120, format: '16:9 · Horizontal', includes: ['20 sec – 2 min', 'Elegant, cinematic'] },
     value:     { name: 'Value Edit',     price: 100, format: '16:9 · Horizontal', includes: ['20 sec – 2 min', 'Walkthrough', 'Clean, ambient'] },
-    starter:   { kind: 'plan', name: 'Starter Plan', price: 260, unit: 'month', includes: ['4 short-form videos a month ($65 each)', '72-hour delivery', '2 revision rounds per video', 'Unused videos roll over 1 month'] },
-    growth:    { kind: 'plan', name: 'Growth Plan',  price: 480, unit: 'month', includes: ['8 short-form videos a month ($60 each)', '48-hour delivery', '2 revision rounds per video', 'Your own saved style', 'Unused videos roll over 1 month'] },
-    scale:     { kind: 'plan', name: 'Scale Plan',   price: 880, unit: 'month', includes: ['16 short-form videos a month ($55 each)', '24-hour delivery', '3 revision rounds per video', 'Dedicated editor', 'Unused videos roll over 1 month'] },
+    starter:   { kind: 'plan', name: 'Starter Plan', price: 280, unit: 'month', includes: ['4 short-form videos a month ($70 each)', '72-hour delivery', '2 revision rounds per video', 'Unused videos roll over 1 month'] },
+    growth:    { kind: 'plan', name: 'Growth Plan',  price: 520, unit: 'month', includes: ['8 short-form videos a month ($65 each)', '48-hour delivery', '2 revision rounds per video', 'Your own saved style', 'Unused videos roll over 1 month'] },
+    scale:     { kind: 'plan', name: 'Scale Plan',   price: 960, unit: 'month', includes: ['16 short-form videos a month ($60 each)', '24-hour delivery', '3 revision rounds per video', 'Dedicated editor', 'Unused videos roll over 1 month'] },
     listing_basic: { kind: 'pack', name: 'Listing Basic', price: 160, was: 180, unit: 'listing', includes: ['1 Value Edit (20 sec – 2 min)', '1 Viral Edit (15–59 sec)', '24–72 hour delivery · 2 revisions'] },
     listing_pro:   { kind: 'pack', name: 'Listing Pro',   price: 230, was: 270, unit: 'listing', includes: ['1 Cinematic Edit (20 sec – 2 min)', '2 short-form videos', '24–72 hour delivery · 2 revisions'] },
     trial:     { kind: 'trial', name: 'First Edit Trial', price: 30, unit: 'video', includes: ['1 short-form video, any style', 'Full quality', 'One time per client'] }
